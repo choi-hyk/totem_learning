@@ -1,0 +1,11 @@
+transformers==4.43.3
+accelerate==0.33.0
+tokenizers==0.19.1
+safetensors>=0.4.3
+huggingface-hub>=0.24.6
+
+langchain==0.2.12
+langchain-core==0.2.35
+langchain-community==0.2.11
+langchain-huggingface>=0.1.0
+pydantic>=2.6
